@@ -1,0 +1,6 @@
+{
+  "name": "Kala & Loom",
+  "description": "Modern mobile-friendly clothing store with customer accounts, size selection, PhonePe and Google Pay demo checkout, order tracking, and a role-based admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
